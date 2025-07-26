@@ -1,0 +1,53 @@
+.top{
+  display: flex;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 100px;
+  background: linear-gradient(to right, #141e30, #243b55);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.right ,.left{
+  width: 250px;
+}
+.middle{
+  flex: 1;
+}
+.logo-left{
+  height: 75px;
+  width: 75px;
+  position: relative;
+  top: 10px;
+  left: 80px;
+  border-radius: 50px;
+}
+.logo-left:active{
+transform: scale(0.95);
+opacity: 0.8;
+transition: opacity 0.15s transform 0.15s ease-in-out;
+cursor: pointer;
+}
+.logo-right{
+  height: 75px;
+  width: 75px;
+  position: relative;
+  top: 10px;
+  left: 90px;
+  border-radius: 50px;
+}
+.logo-right:active{
+transform: scale(0.95);
+opacity: 0.8;
+transition:opacity 0.15s transform 0.15s ease-in-out;
+cursor: pointer;
+}
+.main-logo{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 24px;
+  font-weight: 100;
+  position: relative;
+  top: 10px;
+  left: 650px;
+  color: white;
+}
