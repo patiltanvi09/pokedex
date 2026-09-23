@@ -1,58 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Pseudo-Legendary Pokémon</title>
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Pokédex — Pseudo-Legendary Pokémon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/global.css">
   <link rel="stylesheet" href="style/header.css">
   <link rel="stylesheet" href="style/pseudo.css">
-     <link rel="stylesheet" href="style/footer.css">
-    <link rel="stylesheet" href="style/global.css">
+  <link rel="stylesheet" href="style/modal.css">
+  <link rel="stylesheet" href="style/battle.css">
+  <link rel="stylesheet" href="style/footer.css">
 </head>
 <body>
-     <header>
-   <div class="top">
-        <div class="left">
-           <img class="logo-left" src="images/final-1.jpg">
-           
-           <div class="dropdown" id="classic-dropdown" tabindex="0" aria-haspopup="listbox" aria-expanded="false">
-             <button class="dropdown-toggle" type="button" aria-label="Open Pokémon categories"style="color: whitesmoke;font-family: 'Courier New', Courier, monospace;">
-               Pseudo-Legendary Pokémon
-               <span class="arrow" aria-hidden="true"></span>
-             </button>
-             <ul class="dropdown-list" role="listbox" tabindex="-1">
-               <li role="option" data-href="index.html" style="color: whitesmoke;font-family: 'Courier New', Courier, monospace;">Starter Pokémon</li>
-               <li role="option" data-href="legendary.html" style="color: whitesmoke;font-family: 'Courier New', Courier, monospace;">Legendary Pokémon</li>
-               <li role="option" data-href="mythical.html" style="color: whitesmoke;font-family: 'Courier New', Courier, monospace;">Mythical Pokémon</li>
-               <li role="option" data-href="regional.html" style="color: whitesmoke;font-family: 'Courier New', Courier, monospace;">Regional Pokémon</li>
-               <li role="option" data-href="psuedo.html" style="color: whitesmoke;font-family: 'Courier New', Courier, monospace;">Psuedo-Legendary Pokémon</li>
-             </ul>
-           </div>
+  <header>
+    <div class="top">
+      <div class="left">
+        <div class="sensor-array">
+          <div class="lens-main" title="Pokédex Scanner Active"></div>
+          <div class="led-dots">
+            <span class="dot-ruby"></span>
+            <span class="dot-amber"></span>
+            <span class="dot-emerald"></span>
+          </div>
         </div>
-        <div class="middle">
-           <p class="main-logo">Pokédex</p     >
+        
+        <div class="dropdown" id="classic-dropdown">
+          <button class="dropdown-toggle" type="button">
+            Pseudo-Legendary Pokémon
+            <span class="arrow"></span>
+          </button>
+          <ul class="dropdown-list">
+            <li data-href="index.html">Starter Pokémon</li>
+            <li data-href="legendary.html">Legendary Pokémon</li>
+            <li data-href="mythical.html">Mythical Pokémon</li>
+            <li data-href="regional.html">Regional Pokémon</li>
+            <li data-href="psuedo.html">Pseudo-Legendary Pokémon</li>
+          </ul>
         </div>
-        <div class="right">
-            <img src="images/user-2.jpg" class="logo-right">  
-         </div>
-     </div>
- </header>
+      </div>
 
+      <div class="header-search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="search" id="headerSearchInput" class="header-search-input" placeholder="Search Pokémon on page...">
+      </div>
 
-  <main>
+      <div class="right">
+        <button id="btnLaunchArena" class="btn-arena-trigger">
+          <span>⚔️</span>
+          <span>Stadium</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="pseudo-container">
     <section>
-      <h2>Pseudo-Legendary Pokémon</h2>
+      <h2>🐉 Pseudo-Legendary Pokémon</h2>
       <div class="pokemon-list" id="pseudo-list"></div>
     </section>
   </main>
 
   <footer> 
-    <p>&copy; 2025 Pokédex.com . All rights reserved.</p>
+    <p>&copy; 2026 Pokédex.com • Data & Artwork via <a href="https://pokeapi.co/" target="_blank">PokeAPI</a></p>
   </footer>
 
-
+  <script src="scripts/loadPokemon.js"></script>
+  <script src="scripts/battle.js"></script>
   <script src="scripts/header.js"></script>
   <script src="scripts/pseudo.js"></script>
-  
 </body>
 </html>
